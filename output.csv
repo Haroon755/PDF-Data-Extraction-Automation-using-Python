@@ -1,0 +1,16 @@
+Page,Content
+1,Invoice Report
+1,Invoice Number: INV-1023
+1,Date: 15 August 2025
+1,Customer Name: Ali Khan
+1,Email: ali.khan@email.com
+1,Items Purchased:
+1,Laptop Bag - 1 - 3500 PKR
+1,Wireless Mouse - 2 - 2400 PKR
+1,USB Cable - 3 - 900 PKR
+1,Subtotal: 6800 PKR
+1,Tax: 200 PKR
+1,Total Amount: 7000 PKR
+1,Payment Method: Cash
+1,Status: Paid
+1,Thank you for your business.
